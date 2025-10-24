@@ -1,8 +1,9 @@
+![tag:innovationlab](https://img.shields.io/badge/innovationlab-3D8BD3)
 ![tag:calhacks](https://img.shields.io/badge/calhacks-FF6B35)
 ![tag:food](https://img.shields.io/badge/food-4CAF50)
-![tag:rewards](https://img.shields.io/badge/rewards-FFD700)
-![tag:ai-powered](https://img.shields.io/badge/ai_powered-9C27B0)
-![tag:storytelling](https://img.shields.io/badge/storytelling-E91E63)
+![tag:rewards](https://img.shields.io/badge/Coupon-FFD700)
+![tag:Pizza](https://img.shields.io/badge/Pizza-E91E63)
+![tag:hackathon](https://img.shields.io/badge/hackathon-5F43F1)
 
 # 🍕 Pizza Coupon Agent
 
