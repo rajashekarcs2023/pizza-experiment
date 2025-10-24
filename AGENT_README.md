@@ -13,8 +13,8 @@ Your friendly pizza fairy at CalHacks 12.0! Share your most creative pizza story
 🎭 **AI-Powered Story Evaluation**: Share your pizza adventures and I'll use advanced AI to rate your creativity, storytelling, and passion for pizza. The more engaging your story, the better your reward!
 
 🎫 **Tiered Coupon System**: Earn coupons based on your story quality:
-- 🌟 **PREMIUM** (8-10 rating): Large pizza with premium toppings
-- ⭐ **STANDARD** (6-7 rating): Medium pizza with classic toppings  
+- 🌟 **PREMIUM** (8-10 rating): 3 slices of your favorite pizza
+- ⭐ **STANDARD** (6-7 rating): 2 slices of your favorite pizza
 - 🍕 **BASIC** (1-5 rating): Personal pizza - because every story deserves pizza!
 
 ✨ **Dynamic Prompts**: I generate unique, fun prompts every time using OpenAI to inspire your creativity - whether I'm a Pizza Genie, Pizza Fairy, or Pizza Detective!
